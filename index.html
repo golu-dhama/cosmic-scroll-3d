@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <title>Cosmic Scroll · 3D</title>
+    <!-- SEO / Social meta -->
+    <meta property="og:title" content="Cosmic Scroll – 3D Parallax Journey" />
+    <meta
+      property="og:description"
+      content="Scroll through a living galaxy. A viral‑ready web experience."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+
+    <div class="scroll-hint" id="scroll-hint">
+      <i class="fas fa-chevron-down"></i> SCROLL
+    </div>
+
+    <div class="content">
+      <section id="home">
+        <div class="section-inner">
+          <h1>INFINITE<br />VOYAGE</h1>
+          <p>Scroll through a living galaxy. Each move takes you deeper.</p>
+          <div class="card-grid" style="max-width: 500px; margin: 1.5rem auto">
+            <div class="card">
+              <i class="fas fa-star"></i>
+              <h3>10k stars</h3>
+            </div>
+            <div class="card">
+              <i class="fas fa-sync-alt"></i>
+              <h3>real‑time 3D</h3>
+            </div>
+            <div class="card">
+              <i class="fas fa-mouse"></i>
+              <h3>scroll = fly</h3>
+            </div>
+          </div>
+          <a href="#about" class="btn"
+            >Begin <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-inner">
+          <h2>Beyond the screen</h2>
+          <p>We fuse WebGL and design to create experiences that feel alive.</p>
+          <div
+            style="
+              display: flex;
+              gap: 1rem;
+              justify-content: center;
+              flex-wrap: wrap;
+              margin: 1.5rem 0;
+            "
+          >
+            <span
+              style="
+                font-size: 1.5rem;
+                background: rgba(255, 255, 255, 0.1);
+                padding: 0.3rem 1.2rem;
+                border-radius: 60px;
+              "
+              >3D</span
+            >
+            <span
+              style="
+                font-size: 1.5rem;
+                background: rgba(255, 255, 255, 0.1);
+                padding: 0.3rem 1.2rem;
+                border-radius: 60px;
+              "
+              >AI</span
+            >
+            <span
+              style="
+                font-size: 1.5rem;
+                background: rgba(255, 255, 255, 0.1);
+                padding: 0.3rem 1.2rem;
+                border-radius: 60px;
+              "
+              >WebGL</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="section-inner">
+          <h2>What we craft</h2>
+          <div class="card-grid">
+            <div class="card">
+              <i class="fas fa-cubes"></i>
+              <h3>Immersive 3D</h3>
+            </div>
+            <div class="card">
+              <i class="fas fa-vr-cardboard"></i>
+              <h3>WebXR ready</h3>
+            </div>
+            <div class="card">
+              <i class="fas fa-paint-brush"></i>
+              <h3>Generative art</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <div class="section-inner">
+          <h2>Explorations</h2>
+          <div class="card-grid">
+            <div class="card">
+              <i class="fas fa-saturn"></i>
+              <h3>NEBULA 9</h3>
+            </div>
+            <div class="card">
+              <i class="fas fa-meteor"></i>
+              <h3>DEEP FIELD</h3>
+            </div>
+            <div class="card">
+              <i class="fas fa-galaxy"></i>
+              <h3>ANDROMEDA</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-inner">
+          <h2>Connect</h2>
+          <p>Ready to create something viral?</p>
+          <div
+            style="
+              display: flex;
+              gap: 1.5rem;
+              justify-content: center;
+              margin: 1.5rem 0;
+            "
+          >
+            <a href="#" style="color: white; font-size: 2rem"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" style="color: white; font-size: 2rem"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" style="color: white; font-size: 2rem"
+              ><i class="fab fa-github"></i
+            ></a>
+          </div>
+          <a href="mailto:hello@cosmic.dev" class="btn">hello@cosmic.dev</a>
+        </div>
+      </section>
+
+      <section id="blog">
+        <div class="section-inner">
+          <h2>Latest</h2>
+          <div class="card-grid">
+            <div class="card">
+              <span style="opacity: 0.6">FEB 2026</span>
+              <h3>Future of scroll</h3>
+            </div>
+            <div class="card">
+              <span style="opacity: 0.6">JAN 2026</span>
+              <h3>WebGL opt.</h3>
+            </div>
+            <div class="card">
+              <span style="opacity: 0.6">DEC 2025</span>
+              <h3>Viral design</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>✦ COSMIC SCROLL ✦</p>
+        <div>
+          <a href="#"><i class="fab fa-twitter"></i></a
+          ><a href="#"><i class="fab fa-instagram"></i></a
+          ><a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p>© 2026 – Made to trend</p>
+      </footer>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.128.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="logic.js"></script>
+  </body>
+</html>
